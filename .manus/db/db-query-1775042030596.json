@@ -1,0 +1,50 @@
+{
+  "query": "SELECT \n  DATE(emission_date) as data,\n  COUNT(*) as quantidade\nFROM nfe_xmls \nGROUP BY DATE(emission_date)\nORDER BY data DESC\nLIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3YEpW8QV41j52aP.49ffa9bdf462 --database Kie2HrgKkbqmYNbZtjMPZE --execute SELECT \n  DATE(emission_date) as data,\n  COUNT(*) as quantidade\nFROM nfe_xmls \nGROUP BY DATE(emission_date)\nORDER BY data DESC\nLIMIT 10;",
+  "rows": [
+    {
+      "data": "2026-03-01",
+      "quantidade": "15"
+    },
+    {
+      "data": "2026-02-28",
+      "quantidade": "34"
+    },
+    {
+      "data": "2026-02-27",
+      "quantidade": "61"
+    },
+    {
+      "data": "2026-02-26",
+      "quantidade": "46"
+    },
+    {
+      "data": "2026-02-25",
+      "quantidade": "61"
+    },
+    {
+      "data": "2026-02-24",
+      "quantidade": "69"
+    },
+    {
+      "data": "2026-02-23",
+      "quantidade": "97"
+    },
+    {
+      "data": "2026-02-22",
+      "quantidade": "36"
+    },
+    {
+      "data": "2026-02-21",
+      "quantidade": "31"
+    },
+    {
+      "data": "2026-02-20",
+      "quantidade": "54"
+    }
+  ],
+  "messages": [],
+  "stdout": "data\tquantidade\n2026-03-01\t15\n2026-02-28\t34\n2026-02-27\t61\n2026-02-26\t46\n2026-02-25\t61\n2026-02-24\t69\n2026-02-23\t97\n2026-02-22\t36\n2026-02-21\t31\n2026-02-20\t54\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

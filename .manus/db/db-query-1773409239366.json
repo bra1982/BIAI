@@ -1,0 +1,73 @@
+{
+  "query": "SELECT id, status, emission_date, total_value FROM nfe_xmls ORDER BY created_at DESC LIMIT 10; SELECT COUNT(*) as total_items FROM nfe_items;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3YEpW8QV41j52aP.49ffa9bdf462 --database Kie2HrgKkbqmYNbZtjMPZE --execute SELECT id, status, emission_date, total_value FROM nfe_xmls ORDER BY created_at DESC LIMIT 10; SELECT COUNT(*) as total_items FROM nfe_items;",
+  "rows": [
+    {
+      "id": "42",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.00"
+    },
+    {
+      "id": "44",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.00"
+    },
+    {
+      "id": "43",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.00"
+    },
+    {
+      "id": "41",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.00"
+    },
+    {
+      "id": "40",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.50"
+    },
+    {
+      "id": "38",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.50"
+    },
+    {
+      "id": "39",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.50"
+    },
+    {
+      "id": "37",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.50"
+    },
+    {
+      "id": "35",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "199.00"
+    },
+    {
+      "id": "36",
+      "status": "processed",
+      "emission_date": "2026-02-02",
+      "total_value": "99.50"
+    }
+  ],
+  "messages": [
+    "total_items",
+    "0"
+  ],
+  "stdout": "id\tstatus\temission_date\ttotal_value\n42\tprocessed\t2026-02-02\t99.00\n44\tprocessed\t2026-02-02\t99.00\n43\tprocessed\t2026-02-02\t99.00\n41\tprocessed\t2026-02-02\t99.00\n40\tprocessed\t2026-02-02\t99.50\n38\tprocessed\t2026-02-02\t99.50\n39\tprocessed\t2026-02-02\t99.50\n37\tprocessed\t2026-02-02\t99.50\n35\tprocessed\t2026-02-02\t199.00\n36\tprocessed\t2026-02-02\t99.50\ntotal_items\n0\n",
+  "stderr": "",
+  "execution_time_ms": 63
+}

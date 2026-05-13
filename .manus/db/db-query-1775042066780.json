@@ -1,0 +1,15 @@
+{
+  "query": "SELECT \n  COUNT(*) as total_xmls,\n  SUM(CAST(total_value AS DECIMAL(15,2))) as total_revenue,\n  COUNT(DISTINCT marketplace) as marketplaces\nFROM nfe_xmls \nWHERE emission_date >= '2026-03-01' \n  AND emission_date <= '2026-03-31'\n  AND status = 'processed';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3YEpW8QV41j52aP.49ffa9bdf462 --database Kie2HrgKkbqmYNbZtjMPZE --execute SELECT \n  COUNT(*) as total_xmls,\n  SUM(CAST(total_value AS DECIMAL(15,2))) as total_revenue,\n  COUNT(DISTINCT marketplace) as marketplaces\nFROM nfe_xmls \nWHERE emission_date >= '2026-03-01' \n  AND emission_date <= '2026-03-31'\n  AND status = 'processed';",
+  "rows": [
+    {
+      "total_xmls": "15",
+      "total_revenue": "1710.94",
+      "marketplaces": "2"
+    }
+  ],
+  "messages": [],
+  "stdout": "total_xmls\ttotal_revenue\tmarketplaces\n15\t1710.94\t2\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

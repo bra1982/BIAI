@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE `billing_cnpjs` ADD `company_name` varchar(255);\nALTER TABLE `billing_cnpjs` ADD `hint` text;\nALTER TABLE `billing_cnpjs` ADD `logo_url` text;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3YEpW8QV41j52aP.49ffa9bdf462 --database Kie2HrgKkbqmYNbZtjMPZE --execute ALTER TABLE `billing_cnpjs` ADD `company_name` varchar(255);\nALTER TABLE `billing_cnpjs` ADD `hint` text;\nALTER TABLE `billing_cnpjs` ADD `logo_url` text;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 623
+}

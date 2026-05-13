@@ -1,0 +1,37 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3YEpW8QV41j52aP.49ffa9bdf462 --database Kie2HrgKkbqmYNbZtjMPZE --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "billing_cnpjs"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "daily_aggregations"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "marketplace_cnpjs"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "nfe_items"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "nfe_xmls"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "product_costs"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "sku_mappings"
+    },
+    {
+      "Tables_in_Kie2HrgKkbqmYNbZtjMPZE": "users"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_Kie2HrgKkbqmYNbZtjMPZE\n__drizzle_migrations\nbilling_cnpjs\ndaily_aggregations\nmarketplace_cnpjs\nnfe_items\nnfe_xmls\nproduct_costs\nsku_mappings\nusers\n",
+  "stderr": "",
+  "execution_time_ms": 182
+}

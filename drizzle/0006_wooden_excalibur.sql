@@ -1,0 +1,1 @@
+ALTER TABLE `nfe_items` ADD `cfop` varchar(4);

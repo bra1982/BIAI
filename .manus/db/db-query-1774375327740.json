@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE `billing_cnpjs` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`user_id` int NOT NULL,\n\t`cnpj` varchar(14) NOT NULL,\n\t`alias` varchar(50) NOT NULL,\n\t`description` text,\n\t`is_active` boolean DEFAULT true,\n\t`created_at` timestamp NOT NULL DEFAULT (now()),\n\t`updated_at` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `billing_cnpjs_id` PRIMARY KEY(`id`),\n\tCONSTRAINT `unique_billing_cnpj` UNIQUE(`user_id`,`cnpj`)\n);\nCREATE INDEX `billing_cnpjs_user_id_idx` ON `billing_cnpjs` (`user_id`);\nCREATE INDEX `billing_cnpjs_cnpj_idx` ON `billing_cnpjs` (`cnpj`);\nCREATE INDEX `billing_cnpjs_alias_idx` ON `billing_cnpjs` (`alias`);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3YEpW8QV41j52aP.49ffa9bdf462 --database Kie2HrgKkbqmYNbZtjMPZE --execute CREATE TABLE `billing_cnpjs` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`user_id` int NOT NULL,\n\t`cnpj` varchar(14) NOT NULL,\n\t`alias` varchar(50) NOT NULL,\n\t`description` text,\n\t`is_active` boolean DEFAULT true,\n\t`created_at` timestamp NOT NULL DEFAULT (now()),\n\t`updated_at` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `billing_cnpjs_id` PRIMARY KEY(`id`),\n\tCONSTRAINT `unique_billing_cnpj` UNIQUE(`user_id`,`cnpj`)\n);\nCREATE INDEX `billing_cnpjs_user_id_idx` ON `billing_cnpjs` (`user_id`);\nCREATE INDEX `billing_cnpjs_cnpj_idx` ON `billing_cnpjs` (`cnpj`);\nCREATE INDEX `billing_cnpjs_alias_idx` ON `billing_cnpjs` (`alias`);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1562
+}

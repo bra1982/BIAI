@@ -1,0 +1,1 @@
+ALTER TABLE `nfe_xmls` ADD `destiny_uf` varchar(2);
